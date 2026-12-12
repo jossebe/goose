@@ -59,7 +59,6 @@ pub(crate) mod declarative_providers {
         saladcloud,
         saygm,
         scaleway,
-        sophia,
         tanzu,
         tensorix,
         together,
@@ -112,7 +111,6 @@ const BUNDLED_WITHOUT_CATALOG_ENTRY: &[&str] = &[
     "pleumrouter",
     "routerplex",
     "routstr",
-    "sophia",
     "tanzu_ai",
 ];
 

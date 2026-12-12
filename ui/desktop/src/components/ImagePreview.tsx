@@ -8,7 +8,7 @@ const i18n = defineMessages({
   },
   altText: {
     id: 'imagePreview.altText',
-    defaultMessage: 'Sophia image',
+    defaultMessage: 'goose image',
   },
   clickToCollapse: {
     id: 'imagePreview.clickToCollapse',

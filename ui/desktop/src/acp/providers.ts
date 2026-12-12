@@ -12,7 +12,6 @@ import type {
   UpdateCustomProviderRequest,
 } from '../types/providers';
 import { getAcpClient } from './acpConnection';
-import { isProviderAllowed } from '../distribution';
 
 export type { CanonicalModelInfoDto, ProviderSecretDto };
 
@@ -98,7 +97,7 @@ function updateRequestToCreate(
 export async function acpListProviderDetails(): Promise<ProviderDetails[]> {
   const client = await getAcpClient();
   const { entries } = await client.goose.providersList_unstable({});
-  return entries.filter((entry) => isProviderAllowed(entry.providerId)).map(providerEntryToDetails);
+  return entries.map(providerEntryToDetails);
 }
 
 export async function acpListSetupProviderDetails(): Promise<ProviderDetails[]> {
@@ -205,30 +204,28 @@ export async function acpListProviderModels(providerId: string) {
 export async function acpListCatalogProviderDetails(): Promise<ProviderDetails[]> {
   const client = await getAcpClient();
   const { providers } = await client.goose.providersCatalogList_unstable({});
-  return providers
-    .filter((entry) => isProviderAllowed(entry.providerId))
-    .map((entry) => {
-      const name = `catalog_${entry.providerId}`;
-      return {
+  return providers.map((entry) => {
+    const name = `catalog_${entry.providerId}`;
+    return {
+      name,
+      is_configured: false,
+      is_available: false,
+      visible_in_setup: true,
+      deprecated: false,
+      provider_type: 'Catalog',
+      featured: false,
+      uses_acp: false,
+      metadata: {
         name,
-        is_configured: false,
-        is_available: false,
-        visible_in_setup: true,
-        deprecated: false,
-        provider_type: 'Catalog',
-        featured: false,
-        uses_acp: false,
-        metadata: {
-          name,
-          display_name: entry.name,
-          description: new URL(entry.apiUrl).host,
-          default_model: '',
-          model_doc_link: entry.docUrl,
-          config_keys: [],
-          known_models: [],
-        },
-      };
-    });
+        display_name: entry.name,
+        description: new URL(entry.apiUrl).host,
+        default_model: '',
+        model_doc_link: entry.docUrl,
+        config_keys: [],
+        known_models: [],
+      },
+    };
+  });
 }
 
 export async function acpGetCustomProvider(

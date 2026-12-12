@@ -752,7 +752,7 @@ function updateTrayIcon(hasUpdate: boolean) {
     } else {
       iconPath = path.join(process.resourcesPath, 'images', 'iconTemplate.png');
     }
-    trayRef.setToolTip(app.name);
+    trayRef.setToolTip('Goose');
   }
 
   const icon = nativeImage.createFromPath(iconPath);

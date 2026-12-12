@@ -11,7 +11,7 @@ const i18n = defineMessages({
   },
   gooseWouldLikeToCallWithName: {
     id: 'toolConfirmation.gooseWouldLikeToCallWithName',
-    defaultMessage: 'Sophia would like to call {toolName}. Allow?',
+    defaultMessage: 'Goose would like to call {toolName}. Allow?',
   },
 });
 

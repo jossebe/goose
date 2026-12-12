@@ -1,0 +1,14 @@
+{
+  "product_name": "Sophia",
+  "brand_name_in_texts": "Sophia",
+  "providers": {
+    "allowed": ["sophia"],
+    "allow_custom_providers": false,
+    "default_provider": "sophia",
+    "default_model": "qwen-3-8-medium"
+  },
+  "extensions_enabled_by_default": ["chatrecall"],
+  "voice_features": false,
+  "telemetry": false,
+  "auto_updates": false
+}

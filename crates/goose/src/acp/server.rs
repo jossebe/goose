@@ -3156,9 +3156,9 @@ extensions:
     #[test]
     fn default_off_builtin_loads_when_explicitly_requested() {
         let (config, _c, _s) = config_with_yaml("");
-        let selected = selected_builtin_extensions(&config, &explicit_builtin("todo"));
+        let selected = selected_builtin_extensions(&config, &explicit_builtin("chatrecall"));
         assert!(
-            selected.iter().any(|ext| ext.name() == "todo"),
+            selected.iter().any(|ext| ext.name() == "chatrecall"),
             "default-off builtins must load when explicitly requested via builtins"
         );
     }

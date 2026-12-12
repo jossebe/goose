@@ -12,7 +12,7 @@ const i18n = defineMessages({
   description: {
     id: 'goosehintsSection.description',
     defaultMessage:
-      "Configure your project's .goosehints file to provide additional context to Sophia",
+      "Configure your project's .goosehints file to provide additional context to Goose",
   },
   configure: {
     id: 'goosehintsSection.configure',

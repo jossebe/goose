@@ -15,10 +15,6 @@ vi.mock('../acpConnection', () => ({
   getAcpClient: vi.fn(),
 }));
 
-vi.mock('../../distribution', () => ({
-  isProviderAllowed: () => true,
-}));
-
 function selectConfigOption(id: string, currentValue: string) {
   return {
     id,
