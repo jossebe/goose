@@ -66,6 +66,9 @@ const GridLayout = memo(function GridLayout({ children }: { children: React.Reac
   );
 });
 
+// KEYES distribution: users cannot add providers other than SophIA.
+const ALLOW_CUSTOM_PROVIDERS = false;
+
 const CustomProviderCard = memo(function CustomProviderCard({ onClick }: { onClick: () => void }) {
   const intl = useIntl();
   return (
@@ -261,9 +264,11 @@ function ProviderCards({
       />
     ));
 
-    cards.push(
-      <CustomProviderCard key="add-custom" onClick={() => setShowCustomProviderModal(true)} />
-    );
+    if (ALLOW_CUSTOM_PROVIDERS) {
+      cards.push(
+        <CustomProviderCard key="add-custom" onClick={() => setShowCustomProviderModal(true)} />
+      );
+    }
 
     return cards;
   }, [
