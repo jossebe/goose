@@ -1743,10 +1743,10 @@
     "defaultMessage": "Voix en direct"
   },
   "loadingGoose.compacting": {
-    "defaultMessage": "goose compacte la conversation..."
+    "defaultMessage": "Sophia compacte la conversation..."
   },
   "loadingGoose.idle": {
-    "defaultMessage": "goose y travaille…"
+    "defaultMessage": "Sophia y travaille…"
   },
   "loadingGoose.loadingConversation": {
     "defaultMessage": "chargement de la conversation..."
@@ -1755,13 +1755,13 @@
     "defaultMessage": "redémarrage de la session..."
   },
   "loadingGoose.streaming": {
-    "defaultMessage": "goose y travaille…"
+    "defaultMessage": "Sophia y travaille…"
   },
   "loadingGoose.thinking": {
-    "defaultMessage": "goose réfléchit…"
+    "defaultMessage": "Sophia réfléchit…"
   },
   "loadingGoose.waiting": {
-    "defaultMessage": "goose patiente…"
+    "defaultMessage": "Sophia patiente…"
   },
   "localInferenceSettings.deleteConfirm": {
     "defaultMessage": "Supprimer ce modèle ? Vous pourrez le retélécharger plus tard."
