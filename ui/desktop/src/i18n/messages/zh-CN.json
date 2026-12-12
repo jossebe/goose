@@ -18,7 +18,7 @@
     "defaultMessage": "确定要删除“{name}”吗？此操作无法撤销。"
   },
   "appsView.description": {
-    "defaultMessage": "来自你 MCP 服务器的应用，以及 goose 自己构建的应用。你可以通过聊天界面让它创建新应用，新应用会显示在这里。"
+    "defaultMessage": "来自你 MCP 服务器的应用，以及 Sophia 自己构建的应用。你可以通过聊天界面让它创建新应用，新应用会显示在这里。"
   },
   "appsView.errorLoading": {
     "defaultMessage": "加载应用出错：{error}"
@@ -36,7 +36,7 @@
     "defaultMessage": "正在加载应用…"
   },
   "appsView.noAppsDescription": {
-    "defaultMessage": "打开聊天，告诉 goose 你想要什么应用，它可以为你构建一个，然后出现在这里。或者如果有人分享了一个应用，你可以用上面的按钮导入。"
+    "defaultMessage": "打开聊天，告诉 Sophia 你想要什么应用，它可以为你构建一个，然后出现在这里。或者如果有人分享了一个应用，你可以用上面的按钮导入。"
   },
   "appsView.noAppsTitle": {
     "defaultMessage": "暂无可用应用"
@@ -75,7 +75,7 @@
     "defaultMessage": "凭据已删除"
   },
   "authSettings.description": {
-    "defaultMessage": "管理 goose 在本地存储的提供商凭据。"
+    "defaultMessage": "管理 Sophia 在本地存储的提供商凭据。"
   },
   "authSettings.empty": {
     "defaultMessage": "未找到本地存储的提供商凭据。"
@@ -162,10 +162,10 @@
     "defaultMessage": "启动"
   },
   "chat.notification.taskComplete.body": {
-    "defaultMessage": "点击这里让 Goose 窗口回到前台。"
+    "defaultMessage": "点击这里让 Sophia 窗口回到前台。"
   },
   "chat.notification.taskComplete.title": {
-    "defaultMessage": "Goose 完成任务了。"
+    "defaultMessage": "Sophia 完成任务了。"
   },
   "chatInput.dictationError": {
     "defaultMessage": "语音输入错误"
@@ -213,13 +213,13 @@
     "defaultMessage": "正在等待图片保存…"
   },
   "chatSettings.modeDescription": {
-    "defaultMessage": "选择 Goose 在新会话中使用的默认模式。已有会话保持当前模式。"
+    "defaultMessage": "选择 Sophia 在新会话中使用的默认模式。已有会话保持当前模式。"
   },
   "chatSettings.modeTitle": {
     "defaultMessage": "默认模式"
   },
   "chatSettings.responseStylesDescription": {
-    "defaultMessage": "选择 Goose 格式化和呈现回复的方式"
+    "defaultMessage": "选择 Sophia 格式化和呈现回复的方式"
   },
   "chatSettings.responseStylesTitle": {
     "defaultMessage": "回复风格"
@@ -240,10 +240,10 @@
     "defaultMessage": "配置编辑器"
   },
   "configSettings.description": {
-    "defaultMessage": "编辑你的 goose 配置项"
+    "defaultMessage": "编辑你的 Sophia 配置项"
   },
   "configSettings.descriptionWithProvider": {
-    "defaultMessage": "编辑你的 goose 配置项（当前为 {provider} 的配置）"
+    "defaultMessage": "编辑你的 Sophia 配置项（当前为 {provider} 的配置）"
   },
   "configSettings.done": {
     "defaultMessage": "完成"
@@ -315,7 +315,7 @@
     "defaultMessage": "最大轮次"
   },
   "conversationLimitsDropdown.maxTurnsDescription": {
-    "defaultMessage": "Goose 请求用户输入前的最大 agent 轮次"
+    "defaultMessage": "Sophia 请求用户输入前的最大 agent 轮次"
   },
   "costTracker.costUnavailable": {
     "defaultMessage": "无法获取 {model} 的费用数据（输入 {inputTokens}、输出 {outputTokens} 词元）"
@@ -735,7 +735,7 @@
     "defaultMessage": "编辑 {name} 设置"
   },
   "defaultCardButtons.getStarted": {
-    "defaultMessage": "开始使用 goose！"
+    "defaultMessage": "开始使用 Sophia！"
   },
   "defaultProviderSetupForm.apiHostLabel": {
     "defaultMessage": "API 主机"
@@ -978,7 +978,7 @@
     "defaultMessage": "发生了错误。"
   },
   "errorBoundary.errorWithVersion": {
-    "defaultMessage": "Goose v{version} 发生了错误。"
+    "defaultMessage": "Sophia v{version} 发生了错误。"
   },
   "errorBoundary.heading": {
     "defaultMessage": "嘎！"
@@ -1167,7 +1167,7 @@
     "defaultMessage": "在此启用的扩展将作为新聊天的默认扩展。你也可以在聊天过程中切换活跃的扩展。"
   },
   "extensionsView.description": {
-    "defaultMessage": "这些扩展使用模型上下文协议（MCP）。它们可以通过三大组件扩展 Goose 的能力：Prompts、Resources 和 Tools。按 {searchShortcut} 搜索。"
+    "defaultMessage": "这些扩展使用模型上下文协议（MCP）。它们可以通过三大组件扩展 Sophia 的能力：Prompts、Resources 和 Tools。按 {searchShortcut} 搜索。"
   },
   "extensionsView.heading": {
     "defaultMessage": "扩展"
@@ -1185,13 +1185,13 @@
     "defaultMessage": "AA:BB:CC:… 或 sha256/base64"
   },
   "externalBackendSection.description": {
-    "defaultMessage": "默认情况下 Goose 会启动本地后端。此选项用于连接到外部的 ACP 兼容后端。"
+    "defaultMessage": "默认情况下 Sophia 会启动本地后端。此选项用于连接到外部的 ACP 兼容后端。"
   },
   "externalBackendSection.fingerprintRequiresHttps": {
     "defaultMessage": "使用证书指纹时 URL 必须为 https"
   },
   "externalBackendSection.restartNote": {
-    "defaultMessage": "更改将应用于新的聊天窗口。重启 Goose 可更新现有窗口。"
+    "defaultMessage": "更改将应用于新的聊天窗口。重启 Sophia 可更新现有窗口。"
   },
   "externalBackendSection.secretKey": {
     "defaultMessage": "密钥"
@@ -1206,7 +1206,7 @@
     "defaultMessage": "后端基础 URL"
   },
   "externalBackendSection.serverUrlHelp": {
-    "defaultMessage": "输入 HTTP(S) 基础 URL。Goose 会检查该地址下的 /status，并连接到其下的 /acp。"
+    "defaultMessage": "输入 HTTP(S) 基础 URL。Sophia 会检查该地址下的 /status，并连接到其下的 /acp。"
   },
   "externalBackendSection.title": {
     "defaultMessage": "外部后端（ACP）"
@@ -1245,7 +1245,7 @@
     "defaultMessage": "Developer"
   },
   "goosehintsModal.dialogDescription": {
-    "defaultMessage": "为你的项目提供额外上下文，改善与 Goose 的沟通"
+    "defaultMessage": "为你的项目提供额外上下文，改善与 Sophia 的沟通"
   },
   "goosehintsModal.dialogTitle": {
     "defaultMessage": "配置项目提示（.goosehints）"
@@ -1266,7 +1266,7 @@
     "defaultMessage": "已找到 .goosehints 文件：{filePath}"
   },
   "goosehintsModal.helpText1": {
-    "defaultMessage": ".goosehints 是一个文本文件，用于为你的项目提供额外上下文，改善与 Goose 的沟通。"
+    "defaultMessage": ".goosehints 是一个文本文件，用于为你的项目提供额外上下文，改善与 Sophia 的沟通。"
   },
   "goosehintsModal.helpText2": {
     "defaultMessage": "请确认已在扩展页面启用 {bold} 扩展。此扩展是使用 .goosehints 所必需的。你需要重启会话，.goosehints 的更新才会生效。"
@@ -1293,13 +1293,13 @@
     "defaultMessage": "配置"
   },
   "goosehintsSection.description": {
-    "defaultMessage": "配置项目的 .goosehints 文件，为 Goose 提供额外上下文"
+    "defaultMessage": "配置项目的 .goosehints 文件，为 Sophia 提供额外上下文"
   },
   "goosehintsSection.title": {
     "defaultMessage": "项目提示（.goosehints）"
   },
   "groupedExtensionLoadingToast.askGoose": {
-    "defaultMessage": "问问 goose"
+    "defaultMessage": "问问 Sophia"
   },
   "groupedExtensionLoadingToast.collapseDetails": {
     "defaultMessage": "收起详情"
@@ -1419,7 +1419,7 @@
     "defaultMessage": "Hugging Face"
   },
   "imagePreview.altText": {
-    "defaultMessage": "goose 图片"
+    "defaultMessage": "Sophia 图片"
   },
   "imagePreview.clickToCollapse": {
     "defaultMessage": "点击收起"
@@ -1467,7 +1467,7 @@
     "defaultMessage": "配方文件"
   },
   "importRecipeForm.reviewWarning": {
-    "defaultMessage": "在将配方文件添加到 goose 之前，请务必先审查其内容。"
+    "defaultMessage": "在将配方文件添加到 Sophia 之前，请务必先审查其内容。"
   },
   "importRecipeForm.schemaDescription": {
     "defaultMessage": "你的 YAML 或 JSON 文件应遵循此结构。必填字段：title、description，以及 instructions 或 prompt 之一。"
@@ -1578,13 +1578,13 @@
     "defaultMessage": "应用内快捷键"
   },
   "keyboardShortcuts.categoryApplicationDescription": {
-    "defaultMessage": "当 Goose 为活动应用时，这些快捷键生效"
+    "defaultMessage": "当 Sophia 为活动应用时，这些快捷键生效"
   },
   "keyboardShortcuts.categoryGlobal": {
     "defaultMessage": "全局快捷键"
   },
   "keyboardShortcuts.categoryGlobalDescription": {
-    "defaultMessage": "这些快捷键系统范围内有效，即使 Goose 未聚焦"
+    "defaultMessage": "这些快捷键系统范围内有效，即使 Sophia 未聚焦"
   },
   "keyboardShortcuts.categorySearch": {
     "defaultMessage": "搜索快捷键"
@@ -1626,10 +1626,10 @@
     "defaultMessage": "查找上一个"
   },
   "keyboardShortcuts.focusWindowDescription": {
-    "defaultMessage": "从任何位置将 Goose 窗口置于前台"
+    "defaultMessage": "从任何位置将 Sophia 窗口置于前台"
   },
   "keyboardShortcuts.focusWindowLabel": {
-    "defaultMessage": "聚焦 Goose 窗口"
+    "defaultMessage": "聚焦 Sophia 窗口"
   },
   "keyboardShortcuts.loading": {
     "defaultMessage": "加载中…"
@@ -1641,7 +1641,7 @@
     "defaultMessage": "新建聊天"
   },
   "keyboardShortcuts.newChatWindowDescription": {
-    "defaultMessage": "打开一个新的 Goose 窗口"
+    "defaultMessage": "打开一个新的 Sophia 窗口"
   },
   "keyboardShortcuts.newChatWindowLabel": {
     "defaultMessage": "新聊天窗口"
@@ -1680,7 +1680,7 @@
     "defaultMessage": "重置为默认"
   },
   "keyboardShortcuts.restartDescription": {
-    "defaultMessage": "应用快捷键（如新建聊天、设置等）的更改需要重启 Goose 才能生效。全局快捷键（聚焦窗口、快速启动器）立即生效。"
+    "defaultMessage": "应用快捷键（如新建聊天、设置等）的更改需要重启 Sophia 才能生效。全局快捷键（聚焦窗口、快速启动器）立即生效。"
   },
   "keyboardShortcuts.restartRequired": {
     "defaultMessage": "需要重启"
@@ -1710,7 +1710,7 @@
     "defaultMessage": "切换导航"
   },
   "launcher.placeholder": {
-    "defaultMessage": "问 goose 任何问题…"
+    "defaultMessage": "问 Sophia 任何问题…"
   },
   "liveVoice.connecting": {
     "defaultMessage": "正在连接实时语音"
@@ -1737,7 +1737,7 @@
     "defaultMessage": "取消麦克风静音"
   },
   "liveVoiceSettings.description": {
-    "defaultMessage": "与 Goose 进行实时语音对话"
+    "defaultMessage": "与 Sophia 进行实时语音对话"
   },
   "liveVoiceSettings.title": {
     "defaultMessage": "实时语音"
@@ -2397,7 +2397,7 @@
     "defaultMessage": "服务器可能正在启动或暂时不可用。"
   },
   "onboardingGuard.checkProviderErrorTitle": {
-    "defaultMessage": "无法连接到 Goose 服务器"
+    "defaultMessage": "无法连接到 Sophia 服务器"
   },
   "onboardingGuard.retry": {
     "defaultMessage": "重试"
@@ -2406,10 +2406,10 @@
     "defaultMessage": "你的本地 AI agent。连接 AI 模型提供商即可开始。"
   },
   "onboardingGuard.welcomeTitle": {
-    "defaultMessage": "欢迎使用 goose"
+    "defaultMessage": "欢迎使用 Sophia"
   },
   "onboardingSuccess.allSet": {
-    "defaultMessage": "一切就绪，可以开始使用 goose 了。"
+    "defaultMessage": "一切就绪，可以开始使用 Sophia 了。"
   },
   "onboardingSuccess.connectedTo": {
     "defaultMessage": "已连接到 {providerName}"
@@ -2667,7 +2667,7 @@
     "defaultMessage": "保存提示词失败"
   },
   "promptsSettings.promptEditingDescription": {
-    "defaultMessage": "自定义在不同上下文中定义 goose 行为的提示词。这些提示词使用 Jinja2 模板语法。修改模板变量时请小心，错误的更改可能导致功能失效。欢迎把改进分享给社区。"
+    "defaultMessage": "自定义在不同上下文中定义 Sophia 行为的提示词。这些提示词使用 Jinja2 模板语法。修改模板变量时请小心，错误的更改可能导致功能失效。欢迎把改进分享给社区。"
   },
   "promptsSettings.promptEditingTitle": {
     "defaultMessage": "提示词编辑"
@@ -2721,7 +2721,7 @@
     "defaultMessage": "登录中…"
   },
   "providerConfigurationModal.addApiKeyDescription": {
-    "defaultMessage": "添加此提供商的 API 密钥以接入 goose"
+    "defaultMessage": "添加此提供商的 API 密钥以接入 Sophia"
   },
   "providerConfigurationModal.browserWindowHint": {
     "defaultMessage": "将打开浏览器窗口，请完成登录。"
@@ -2757,7 +2757,7 @@
     "defaultMessage": "错误"
   },
   "providerConfigurationModal.externalSetupIntro": {
-    "defaultMessage": "此提供商在 goose 之外配置。请按照以下步骤："
+    "defaultMessage": "此提供商在 Sophia 之外配置。请按照以下步骤："
   },
   "providerConfigurationModal.goBack": {
     "defaultMessage": "返回"
@@ -2838,7 +2838,7 @@
     "defaultMessage": "正在加载提供商…"
   },
   "providerSettings.onboardingDescription": {
-    "defaultMessage": "选择一个 AI 模型提供商来开始使用 goose。你需要用各提供商生成的 API 密钥，密钥将加密后本地存储。你随时可以在设置中更改提供商。"
+    "defaultMessage": "选择一个 AI 模型提供商来开始使用 Sophia。你需要用各提供商生成的 API 密钥，密钥将加密后本地存储。你随时可以在设置中更改提供商。"
   },
   "providerSettings.otherProviders": {
     "defaultMessage": "其他提供商"
@@ -3768,7 +3768,7 @@
     "defaultMessage": "聊天历史"
   },
   "sessions.chatHistoryDesc": {
-    "defaultMessage": "查看并搜索你与 Goose 的过往对话。按 {shortcut} 搜索。"
+    "defaultMessage": "查看并搜索你与 Sophia 的过往对话。按 {shortcut} 搜索。"
   },
   "sessions.close": {
     "defaultMessage": "关闭"
@@ -3861,7 +3861,7 @@
     "defaultMessage": "会话描述更新成功"
   },
   "settings.appearance.description": {
-    "defaultMessage": "配置 goose 在你系统中的外观"
+    "defaultMessage": "配置 Sophia 在你系统中的外观"
   },
   "settings.appearance.title": {
     "defaultMessage": "外观"
@@ -3876,7 +3876,7 @@
     "defaultMessage": "费用跟踪"
   },
   "settings.dockIcon.description": {
-    "defaultMessage": "在 Dock 中显示 goose"
+    "defaultMessage": "在 Dock 中显示 Sophia"
   },
   "settings.dockIcon.title": {
     "defaultMessage": "Dock 图标"
@@ -3894,7 +3894,7 @@
     "defaultMessage": "帮助与反馈"
   },
   "settings.language.description": {
-    "defaultMessage": "选择 goose 的显示语言"
+    "defaultMessage": "选择 Sophia 的显示语言"
   },
   "settings.language.dutch": {
     "defaultMessage": "荷兰语"
@@ -3954,7 +3954,7 @@
     "defaultMessage": "繁体中文"
   },
   "settings.menuBarIcon.description": {
-    "defaultMessage": "在菜单栏显示 goose"
+    "defaultMessage": "在菜单栏显示 Sophia"
   },
   "settings.menuBarIcon.title": {
     "defaultMessage": "菜单栏图标"
@@ -3975,7 +3975,7 @@
     "defaultMessage": "点击“通知”"
   },
   "settings.notifications.modal.macStep3": {
-    "defaultMessage": "在应用列表中找到并选择 goose"
+    "defaultMessage": "在应用列表中找到并选择 Sophia"
   },
   "settings.notifications.modal.macStep4": {
     "defaultMessage": "启用通知并按需调整设置"
@@ -3993,7 +3993,7 @@
     "defaultMessage": "前往 系统 > 通知"
   },
   "settings.notifications.modal.winStep3": {
-    "defaultMessage": "在应用列表中找到并选择 goose"
+    "defaultMessage": "在应用列表中找到并选择 Sophia"
   },
   "settings.notifications.modal.winStep4": {
     "defaultMessage": "开启通知并按需调整设置"
@@ -4002,7 +4002,7 @@
     "defaultMessage": "打开设置"
   },
   "settings.notifications.task.description": {
-    "defaultMessage": "窗口在后台时，Goose 完成任务后通知你"
+    "defaultMessage": "窗口在后台时，Sophia 完成任务后通知你"
   },
   "settings.notifications.task.title": {
     "defaultMessage": "任务完成通知"
@@ -4011,13 +4011,13 @@
     "defaultMessage": "通知"
   },
   "settings.preventSleep.description": {
-    "defaultMessage": "goose 运行任务期间保持电脑不休眠（屏幕仍可锁定）"
+    "defaultMessage": "Sophia 运行任务期间保持电脑不休眠（屏幕仍可锁定）"
   },
   "settings.preventSleep.title": {
     "defaultMessage": "阻止休眠"
   },
   "settings.theme.description": {
-    "defaultMessage": "自定义 goose 的外观和风格"
+    "defaultMessage": "自定义 Sophia 的外观和风格"
   },
   "settings.theme.title": {
     "defaultMessage": "主题"
@@ -4113,7 +4113,7 @@
     "defaultMessage": "搜索技能…"
   },
   "skillsView.skillsDescription": {
-    "defaultMessage": "查看已安装的用于扩展 Goose 能力的技能。按 {shortcut} 搜索。"
+    "defaultMessage": "查看已安装的用于扩展 Sophia 能力的技能。按 {shortcut} 搜索。"
   },
   "skillsView.skillsTitle": {
     "defaultMessage": "技能"
@@ -4473,7 +4473,7 @@
     "defaultMessage": "允许 {toolName} 吗？"
   },
   "toolConfirmation.gooseWouldLikeToCallWithName": {
-    "defaultMessage": "Goose 想调用 {toolName}，允许吗？"
+    "defaultMessage": "Sophia 想调用 {toolName}，允许吗？"
   },
   "updateSection.autoDownload": {
     "defaultMessage": "Goose 会在后台下载更新，并在你下次退出或重启时安装。"
@@ -4773,7 +4773,7 @@
     "defaultMessage": "Agent 循环"
   },
   "contextXray.providerManagesContext": {
-    "defaultMessage": "{provider} 自行保存对话历史，只从 goose 接收最新的提示，因此没有可拆解的请求。"
+    "defaultMessage": "{provider} 自行保存对话历史，只从 Sophia 接收最新的提示，因此没有可拆解的请求。"
   },
   "contextXray.autoCompactionPending": {
     "defaultMessage": "已超过自动压缩阈值：在发送下一个请求之前会先压缩对话。"

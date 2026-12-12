@@ -90,7 +90,8 @@ pub static PLATFORM_EXTENSIONS: Lazy<HashMap<&'static str, PlatformExtensionDef>
                 display_name: "Chat Recall",
                 description:
                     "Search past conversations and load session summaries for contextual memory",
-                default_enabled: false,
+                // KEYES distribution: lets users query their history in natural language.
+                default_enabled: true,
                 unprefixed_tools: false,
                 hidden: false,
                 client_factory: |ctx| {

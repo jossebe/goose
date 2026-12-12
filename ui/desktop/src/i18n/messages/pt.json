@@ -18,7 +18,7 @@
     "defaultMessage": "Delete \"{name}\"? This cannot be undone."
   },
   "appsView.description": {
-    "defaultMessage": "Aplicações dos seus servidores MCP e aplicações criadas pelo próprio goose. Pode pedir-lhe para criar novas aplicações através da interface de chat e elas aparecerão aqui."
+    "defaultMessage": "Aplicações dos seus servidores MCP e aplicações criadas pelo próprio Sophia. Pode pedir-lhe para criar novas aplicações através da interface de chat e elas aparecerão aqui."
   },
   "appsView.errorLoading": {
     "defaultMessage": "Erro ao carregar aplicações: {error}"
@@ -36,7 +36,7 @@
     "defaultMessage": "A carregar aplicações..."
   },
   "appsView.noAppsDescription": {
-    "defaultMessage": "Abra um chat e peça ao goose a aplicação que pretende. Ele pode criar uma para si e ela aparecerá aqui. Ou, se alguém tiver partilhado uma aplicação, pode importá-la com o botão acima."
+    "defaultMessage": "Abra um chat e peça ao Sophia a aplicação que pretende. Ele pode criar uma para si e ela aparecerá aqui. Ou, se alguém tiver partilhado uma aplicação, pode importá-la com o botão acima."
   },
   "appsView.noAppsTitle": {
     "defaultMessage": "Nenhuma aplicação disponível"
@@ -75,7 +75,7 @@
     "defaultMessage": "Credencial eliminada"
   },
   "authSettings.description": {
-    "defaultMessage": "Faça a gestão das credenciais de fornecedores armazenadas localmente pelo goose."
+    "defaultMessage": "Faça a gestão das credenciais de fornecedores armazenadas localmente pelo Sophia."
   },
   "authSettings.empty": {
     "defaultMessage": "Não foram encontradas credenciais de fornecedores armazenadas localmente."
@@ -162,10 +162,10 @@
     "defaultMessage": "Iniciar"
   },
   "chat.notification.taskComplete.body": {
-    "defaultMessage": "Clique aqui para colocar o Goose novamente em foco."
+    "defaultMessage": "Clique aqui para colocar o Sophia novamente em foco."
   },
   "chat.notification.taskComplete.title": {
-    "defaultMessage": "O Goose concluiu a tarefa."
+    "defaultMessage": "O Sophia concluiu a tarefa."
   },
   "chatInput.dictationError": {
     "defaultMessage": "Erro de ditado"
@@ -213,13 +213,13 @@
     "defaultMessage": "A aguardar que as imagens sejam guardadas..."
   },
   "chatSettings.modeDescription": {
-    "defaultMessage": "Escolha o modo predefinido que o Goose utiliza para novas sessões. As sessões existentes mantêm o seu modo atual."
+    "defaultMessage": "Escolha o modo predefinido que o Sophia utiliza para novas sessões. As sessões existentes mantêm o seu modo atual."
   },
   "chatSettings.modeTitle": {
     "defaultMessage": "Modo predefinido"
   },
   "chatSettings.responseStylesDescription": {
-    "defaultMessage": "Escolha como o Goose deve formatar e estilizar as suas respostas"
+    "defaultMessage": "Escolha como o Sophia deve formatar e estilizar as suas respostas"
   },
   "chatSettings.responseStylesTitle": {
     "defaultMessage": "Estilos de resposta"
@@ -240,10 +240,10 @@
     "defaultMessage": "Editor de configuração"
   },
   "configSettings.description": {
-    "defaultMessage": "Edite as definições de configuração do seu goose"
+    "defaultMessage": "Edite as definições de configuração do seu Sophia"
   },
   "configSettings.descriptionWithProvider": {
-    "defaultMessage": "Edite as definições de configuração do seu goose (definições atuais de {provider})"
+    "defaultMessage": "Edite as definições de configuração do seu Sophia (definições atuais de {provider})"
   },
   "configSettings.done": {
     "defaultMessage": "Concluído"
@@ -315,7 +315,7 @@
     "defaultMessage": "Máximo de turnos"
   },
   "conversationLimitsDropdown.maxTurnsDescription": {
-    "defaultMessage": "Número máximo de turnos do agente antes de o Goose solicitar a intervenção do utilizador"
+    "defaultMessage": "Número máximo de turnos do agente antes de o Sophia solicitar a intervenção do utilizador"
   },
   "costTracker.costUnavailable": {
     "defaultMessage": "Dados de custo não disponíveis para {model} ({inputTokens} tokens de entrada, {outputTokens} tokens de saída)"
@@ -735,7 +735,7 @@
     "defaultMessage": "Editar definições de {name}"
   },
   "defaultCardButtons.getStarted": {
-    "defaultMessage": "Comece a usar o goose!"
+    "defaultMessage": "Comece a usar o Sophia!"
   },
   "defaultProviderSetupForm.apiHostLabel": {
     "defaultMessage": "Host da API"
@@ -978,7 +978,7 @@
     "defaultMessage": "Ocorreu um erro."
   },
   "errorBoundary.errorWithVersion": {
-    "defaultMessage": "Ocorreu um erro no Goose v{version}."
+    "defaultMessage": "Ocorreu um erro no Sophia v{version}."
   },
   "errorBoundary.heading": {
     "defaultMessage": "Honk!"
@@ -1167,7 +1167,7 @@
     "defaultMessage": "As extensões ativadas aqui são usadas como padrão para novos chats. Você também pode ativar ou desativar extensões durante o chat."
   },
   "extensionsView.description": {
-    "defaultMessage": "Essas extensões usam o Model Context Protocol (MCP). Elas podem expandir as capacidades do Goose usando três componentes principais: Prompts, Recursos e Ferramentas. {searchShortcut} para pesquisar."
+    "defaultMessage": "Essas extensões usam o Model Context Protocol (MCP). Elas podem expandir as capacidades do Sophia usando três componentes principais: Prompts, Recursos e Ferramentas. {searchShortcut} para pesquisar."
   },
   "extensionsView.heading": {
     "defaultMessage": "Extensões"
@@ -1185,13 +1185,13 @@
     "defaultMessage": "AA:BB:CC:... ou sha256/base64"
   },
   "externalBackendSection.description": {
-    "defaultMessage": "Por padrão, o goose inicia um servidor para você; use isto para conectar-se a um servidor goose externo"
+    "defaultMessage": "Por padrão, o Sophia inicia um servidor para você; use isto para conectar-se a um servidor Sophia externo"
   },
   "externalBackendSection.fingerprintRequiresHttps": {
     "defaultMessage": "Certificate fingerprint requires an https URL"
   },
   "externalBackendSection.restartNote": {
-    "defaultMessage": "As alterações exigem reiniciar o Goose para entrar em vigor. As novas janelas de chat se conectarão ao servidor externo."
+    "defaultMessage": "As alterações exigem reiniciar o Sophia para entrar em vigor. As novas janelas de chat se conectarão ao servidor externo."
   },
   "externalBackendSection.secretKey": {
     "defaultMessage": "Chave secreta"
@@ -1206,7 +1206,7 @@
     "defaultMessage": "URL do servidor"
   },
   "externalBackendSection.serverUrlHelp": {
-    "defaultMessage": "Enter the HTTP(S) base URL. Goose checks /status and connects to /acp under this base."
+    "defaultMessage": "Enter the HTTP(S) base URL. Sophia checks /status and connects to /acp under this base."
   },
   "externalBackendSection.title": {
     "defaultMessage": "Servidor Goose"
@@ -1245,7 +1245,7 @@
     "defaultMessage": "Desenvolvedor"
   },
   "goosehintsModal.dialogDescription": {
-    "defaultMessage": "Forneça contexto adicional sobre seu projeto para melhorar a comunicação com o Goose"
+    "defaultMessage": "Forneça contexto adicional sobre seu projeto para melhorar a comunicação com o Sophia"
   },
   "goosehintsModal.dialogTitle": {
     "defaultMessage": "Configurar dicas do projeto (.goosehints)"
@@ -1266,7 +1266,7 @@
     "defaultMessage": "Arquivo .goosehints encontrado em: {filePath}"
   },
   "goosehintsModal.helpText1": {
-    "defaultMessage": ".goosehints é um arquivo de texto usado para fornecer contexto adicional sobre seu projeto e melhorar a comunicação com o Goose."
+    "defaultMessage": ".goosehints é um arquivo de texto usado para fornecer contexto adicional sobre seu projeto e melhorar a comunicação com o Sophia."
   },
   "goosehintsModal.helpText2": {
     "defaultMessage": "Verifique se a extensão {bold} está ativada na página de extensões. Esta extensão é necessária para usar o .goosehints. Você precisará reiniciar sua sessão para que as atualizações do .goosehints entrem em vigor."
@@ -1293,13 +1293,13 @@
     "defaultMessage": "Configurar"
   },
   "goosehintsSection.description": {
-    "defaultMessage": "Configure o arquivo .goosehints do seu projeto para fornecer contexto adicional ao Goose"
+    "defaultMessage": "Configure o arquivo .goosehints do seu projeto para fornecer contexto adicional ao Sophia"
   },
   "goosehintsSection.title": {
     "defaultMessage": "Dicas do projeto (.goosehints)"
   },
   "groupedExtensionLoadingToast.askGoose": {
-    "defaultMessage": "Pergunte ao goose"
+    "defaultMessage": "Pergunte ao Sophia"
   },
   "groupedExtensionLoadingToast.collapseDetails": {
     "defaultMessage": "Recolher detalhes"
@@ -1419,7 +1419,7 @@
     "defaultMessage": "Hugging Face"
   },
   "imagePreview.altText": {
-    "defaultMessage": "imagem do goose"
+    "defaultMessage": "imagem do Sophia"
   },
   "imagePreview.clickToCollapse": {
     "defaultMessage": "Clique para recolher"
@@ -1467,7 +1467,7 @@
     "defaultMessage": "Arquivo da receita"
   },
   "importRecipeForm.reviewWarning": {
-    "defaultMessage": "Certifique-se de revisar o conteúdo dos arquivos de receita antes de adicioná-los à sua interface do goose."
+    "defaultMessage": "Certifique-se de revisar o conteúdo dos arquivos de receita antes de adicioná-los à sua interface do Sophia."
   },
   "importRecipeForm.schemaDescription": {
     "defaultMessage": "Seu arquivo YAML ou JSON deve seguir esta estrutura. Os campos obrigatórios são: title, description e instructions ou prompt."
@@ -1578,13 +1578,13 @@
     "defaultMessage": "Atalhos do Aplicativo"
   },
   "keyboardShortcuts.categoryApplicationDescription": {
-    "defaultMessage": "Estes atalhos funcionam quando o Goose é o aplicativo ativo"
+    "defaultMessage": "Estes atalhos funcionam quando o Sophia é o aplicativo ativo"
   },
   "keyboardShortcuts.categoryGlobal": {
     "defaultMessage": "Atalhos Globais"
   },
   "keyboardShortcuts.categoryGlobalDescription": {
-    "defaultMessage": "Estes atalhos funcionam em todo o sistema, mesmo quando o Goose não está em foco"
+    "defaultMessage": "Estes atalhos funcionam em todo o sistema, mesmo quando o Sophia não está em foco"
   },
   "keyboardShortcuts.categorySearch": {
     "defaultMessage": "Atalhos de Busca"
@@ -1626,10 +1626,10 @@
     "defaultMessage": "Buscar Anterior"
   },
   "keyboardShortcuts.focusWindowDescription": {
-    "defaultMessage": "Trazer a janela do Goose para frente de qualquer lugar"
+    "defaultMessage": "Trazer a janela do Sophia para frente de qualquer lugar"
   },
   "keyboardShortcuts.focusWindowLabel": {
-    "defaultMessage": "Focar a Janela do Goose"
+    "defaultMessage": "Focar a Janela do Sophia"
   },
   "keyboardShortcuts.loading": {
     "defaultMessage": "Carregando..."
@@ -1641,7 +1641,7 @@
     "defaultMessage": "Nova Conversa"
   },
   "keyboardShortcuts.newChatWindowDescription": {
-    "defaultMessage": "Abrir uma nova janela do Goose"
+    "defaultMessage": "Abrir uma nova janela do Sophia"
   },
   "keyboardShortcuts.newChatWindowLabel": {
     "defaultMessage": "Nova Janela de Conversa"
@@ -1680,7 +1680,7 @@
     "defaultMessage": "Redefinir para os Padrões"
   },
   "keyboardShortcuts.restartDescription": {
-    "defaultMessage": "Alterações nos atalhos do aplicativo (como Nova Conversa, Configurações, etc.) exigem reiniciar o Goose para entrar em vigor. Os atalhos globais (Focar a Janela, Iniciador Rápido) funcionam imediatamente."
+    "defaultMessage": "Alterações nos atalhos do aplicativo (como Nova Conversa, Configurações, etc.) exigem reiniciar o Sophia para entrar em vigor. Os atalhos globais (Focar a Janela, Iniciador Rápido) funcionam imediatamente."
   },
   "keyboardShortcuts.restartRequired": {
     "defaultMessage": "Reinício Necessário"
@@ -1710,7 +1710,7 @@
     "defaultMessage": "Alternar Navegação"
   },
   "launcher.placeholder": {
-    "defaultMessage": "Pergunte qualquer coisa ao goose..."
+    "defaultMessage": "Pergunte qualquer coisa ao Sophia..."
   },
   "liveVoice.connecting": {
     "defaultMessage": "Connecting Live voice"
@@ -1737,7 +1737,7 @@
     "defaultMessage": "Unmute microphone"
   },
   "liveVoiceSettings.description": {
-    "defaultMessage": "Tenha uma conversa por voz em tempo real com o Goose"
+    "defaultMessage": "Tenha uma conversa por voz em tempo real com o Sophia"
   },
   "liveVoiceSettings.title": {
     "defaultMessage": "Voz em tempo real"
@@ -2397,7 +2397,7 @@
     "defaultMessage": "O servidor pode estar a iniciar ou temporariamente indisponível."
   },
   "onboardingGuard.checkProviderErrorTitle": {
-    "defaultMessage": "Não foi possível ligar ao servidor Goose"
+    "defaultMessage": "Não foi possível ligar ao servidor Sophia"
   },
   "onboardingGuard.retry": {
     "defaultMessage": "Tentar novamente"
@@ -2406,10 +2406,10 @@
     "defaultMessage": "O seu agente de IA local. Ligue um fornecedor de modelos de IA para começar."
   },
   "onboardingGuard.welcomeTitle": {
-    "defaultMessage": "Bem-vindo ao goose"
+    "defaultMessage": "Bem-vindo ao Sophia"
   },
   "onboardingSuccess.allSet": {
-    "defaultMessage": "Está tudo pronto para começar a usar o goose."
+    "defaultMessage": "Está tudo pronto para começar a usar o Sophia."
   },
   "onboardingSuccess.connectedTo": {
     "defaultMessage": "Ligado a {providerName}"
@@ -2667,7 +2667,7 @@
     "defaultMessage": "Falha ao guardar o prompt"
   },
   "promptsSettings.promptEditingDescription": {
-    "defaultMessage": "Personalize os prompts que definem o comportamento do goose em diferentes contextos. Estes prompts usam a sintaxe de templating Jinja2. Tenha cuidado ao modificar as variáveis de template, pois alterações incorretas podem quebrar a funcionalidade. Partilhe quaisquer melhorias com a comunidade."
+    "defaultMessage": "Personalize os prompts que definem o comportamento do Sophia em diferentes contextos. Estes prompts usam a sintaxe de templating Jinja2. Tenha cuidado ao modificar as variáveis de template, pois alterações incorretas podem quebrar a funcionalidade. Partilhe quaisquer melhorias com a comunidade."
   },
   "promptsSettings.promptEditingTitle": {
     "defaultMessage": "Edição de prompts"
@@ -2721,7 +2721,7 @@
     "defaultMessage": "A iniciar sessão..."
   },
   "providerConfigurationModal.addApiKeyDescription": {
-    "defaultMessage": "Adicione a(s) sua(s) chave(s) de API deste fornecedor para integrar no goose"
+    "defaultMessage": "Adicione a(s) sua(s) chave(s) de API deste fornecedor para integrar no Sophia"
   },
   "providerConfigurationModal.browserWindowHint": {
     "defaultMessage": "Será aberta uma janela do navegador para concluir o início de sessão."
@@ -2757,7 +2757,7 @@
     "defaultMessage": "Erro"
   },
   "providerConfigurationModal.externalSetupIntro": {
-    "defaultMessage": "Este fornecedor é configurado fora do goose. Siga estes passos:"
+    "defaultMessage": "Este fornecedor é configurado fora do Sophia. Siga estes passos:"
   },
   "providerConfigurationModal.goBack": {
     "defaultMessage": "Voltar"
@@ -2838,7 +2838,7 @@
     "defaultMessage": "A carregar fornecedores..."
   },
   "providerSettings.onboardingDescription": {
-    "defaultMessage": "Selecione um fornecedor de modelos de IA para começar a usar o goose. Terá de usar chaves de API geradas por cada fornecedor, que serão encriptadas e armazenadas localmente. Pode alterar o seu fornecedor a qualquer momento nas definições."
+    "defaultMessage": "Selecione um fornecedor de modelos de IA para começar a usar o Sophia. Terá de usar chaves de API geradas por cada fornecedor, que serão encriptadas e armazenadas localmente. Pode alterar o seu fornecedor a qualquer momento nas definições."
   },
   "providerSettings.otherProviders": {
     "defaultMessage": "Outros fornecedores"
@@ -3768,7 +3768,7 @@
     "defaultMessage": "Histórico de conversas"
   },
   "sessions.chatHistoryDesc": {
-    "defaultMessage": "Veja e pesquise as suas conversas anteriores com o Goose. {shortcut} para pesquisar."
+    "defaultMessage": "Veja e pesquise as suas conversas anteriores com o Sophia. {shortcut} para pesquisar."
   },
   "sessions.close": {
     "defaultMessage": "Fechar"
@@ -3861,7 +3861,7 @@
     "defaultMessage": "Descrição da sessão atualizada com êxito"
   },
   "settings.appearance.description": {
-    "defaultMessage": "Configure como o goose aparece no seu sistema"
+    "defaultMessage": "Configure como o Sophia aparece no seu sistema"
   },
   "settings.appearance.title": {
     "defaultMessage": "Aparência"
@@ -3876,7 +3876,7 @@
     "defaultMessage": "Acompanhamento de Custos"
   },
   "settings.dockIcon.description": {
-    "defaultMessage": "Mostrar o goose na dock"
+    "defaultMessage": "Mostrar o Sophia na dock"
   },
   "settings.dockIcon.title": {
     "defaultMessage": "Ícone da dock"
@@ -3894,7 +3894,7 @@
     "defaultMessage": "Ajuda e comentários"
   },
   "settings.language.description": {
-    "defaultMessage": "Escolha o idioma de exibição do goose"
+    "defaultMessage": "Escolha o idioma de exibição do Sophia"
   },
   "settings.language.dutch": {
     "defaultMessage": "Neerlandês"
@@ -3954,7 +3954,7 @@
     "defaultMessage": "Chinês (tradicional)"
   },
   "settings.menuBarIcon.description": {
-    "defaultMessage": "Mostrar o goose na barra de menus"
+    "defaultMessage": "Mostrar o Sophia na barra de menus"
   },
   "settings.menuBarIcon.title": {
     "defaultMessage": "Ícone da barra de menus"
@@ -3975,7 +3975,7 @@
     "defaultMessage": "Clique em Notificações"
   },
   "settings.notifications.modal.macStep3": {
-    "defaultMessage": "Encontre e selecione o goose na lista de aplicações"
+    "defaultMessage": "Encontre e selecione o Sophia na lista de aplicações"
   },
   "settings.notifications.modal.macStep4": {
     "defaultMessage": "Ative as notificações e ajuste as definições conforme pretendido"
@@ -3993,7 +3993,7 @@
     "defaultMessage": "Vá para Sistema > Notificações"
   },
   "settings.notifications.modal.winStep3": {
-    "defaultMessage": "Encontre e selecione o goose na lista de aplicações"
+    "defaultMessage": "Encontre e selecione o Sophia na lista de aplicações"
   },
   "settings.notifications.modal.winStep4": {
     "defaultMessage": "Ative as notificações e ajuste as definições conforme pretendido"
@@ -4002,7 +4002,7 @@
     "defaultMessage": "Abrir Definições"
   },
   "settings.notifications.task.description": {
-    "defaultMessage": "Notificar quando o Goose concluir uma tarefa enquanto a janela está em segundo plano"
+    "defaultMessage": "Notificar quando o Sophia concluir uma tarefa enquanto a janela está em segundo plano"
   },
   "settings.notifications.task.title": {
     "defaultMessage": "Notificações de conclusão de tarefas"
@@ -4011,13 +4011,13 @@
     "defaultMessage": "Notificações"
   },
   "settings.preventSleep.description": {
-    "defaultMessage": "Manter o computador ativo enquanto o goose executa uma tarefa (o ecrã ainda pode ser bloqueado)"
+    "defaultMessage": "Manter o computador ativo enquanto o Sophia executa uma tarefa (o ecrã ainda pode ser bloqueado)"
   },
   "settings.preventSleep.title": {
     "defaultMessage": "Impedir Suspensão"
   },
   "settings.theme.description": {
-    "defaultMessage": "Personalize a aparência e o comportamento do goose"
+    "defaultMessage": "Personalize a aparência e o comportamento do Sophia"
   },
   "settings.theme.title": {
     "defaultMessage": "Tema"
@@ -4113,7 +4113,7 @@
     "defaultMessage": "Pesquisar competências..."
   },
   "skillsView.skillsDescription": {
-    "defaultMessage": "Veja as competências instaladas que ampliam as capacidades do Goose. {shortcut} para pesquisar."
+    "defaultMessage": "Veja as competências instaladas que ampliam as capacidades do Sophia. {shortcut} para pesquisar."
   },
   "skillsView.skillsTitle": {
     "defaultMessage": "Competências"
@@ -4473,7 +4473,7 @@
     "defaultMessage": "Permitir {toolName}?"
   },
   "toolConfirmation.gooseWouldLikeToCallWithName": {
-    "defaultMessage": "O Goose gostaria de invocar {toolName}. Permitir?"
+    "defaultMessage": "O Sophia gostaria de invocar {toolName}. Permitir?"
   },
   "updateSection.autoDownload": {
     "defaultMessage": "O Goose transferirá a atualização em segundo plano e instalá-la-á da próxima vez que sair ou reiniciar."
@@ -4773,7 +4773,7 @@
     "defaultMessage": "Loop do agente"
   },
   "contextXray.providerManagesContext": {
-    "defaultMessage": "{provider} mantém o próprio histórico de conversa e recebe do goose apenas o prompt mais recente, portanto não há pedido para detalhar."
+    "defaultMessage": "{provider} mantém o próprio histórico de conversa e recebe do Sophia apenas o prompt mais recente, portanto não há pedido para detalhar."
   },
   "contextXray.autoCompactionPending": {
     "defaultMessage": "Limite de compactação automática ultrapassado: a conversa é compactada antes de o próximo pedido ser enviado."

@@ -8,6 +8,7 @@ import { LiveVoiceSettings } from './LiveVoiceSettings';
 import { SpellcheckToggle } from './SpellcheckToggle';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../../ui/card';
 import { defineMessages, useIntl } from '../../../i18n';
+import { VOICE_FEATURES_ENABLED } from '../../../distribution';
 
 const i18n = defineMessages({
   modeTitle: {
@@ -17,7 +18,7 @@ const i18n = defineMessages({
   modeDescription: {
     id: 'chatSettings.modeDescription',
     defaultMessage:
-      'Choose the default mode Goose uses for new sessions. Existing sessions keep their current mode.',
+      'Choose the default mode Sophia uses for new sessions. Existing sessions keep their current mode.',
   },
   responseStylesTitle: {
     id: 'chatSettings.responseStylesTitle',
@@ -25,7 +26,7 @@ const i18n = defineMessages({
   },
   responseStylesDescription: {
     id: 'chatSettings.responseStylesDescription',
-    defaultMessage: 'Choose how Goose should format and style its responses',
+    defaultMessage: 'Choose how Sophia should format and style its responses',
   },
 });
 
@@ -52,8 +53,12 @@ export default function ChatSettingsSection() {
 
       <Card className="pb-2 rounded-lg">
         <CardContent className="px-2">
-          <LiveVoiceSettings />
-          <DictationSettings />
+          {VOICE_FEATURES_ENABLED && (
+            <>
+              <LiveVoiceSettings />
+              <DictationSettings />
+            </>
+          )}
           <SpellcheckToggle />
         </CardContent>
       </Card>

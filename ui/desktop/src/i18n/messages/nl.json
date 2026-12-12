@@ -39,7 +39,7 @@
     "defaultMessage": "\"{name}\" verwijderen? Dit kun je niet terugdraaien."
   },
   "appsView.description": {
-    "defaultMessage": "Apps uit je MCP-servers en apps die goose zelf heeft gebouwd. Je kunt in de chat om een nieuwe app vragen; die verschijnt dan hier."
+    "defaultMessage": "Apps uit je MCP-servers en apps die Sophia zelf heeft gebouwd. Je kunt in de chat om een nieuwe app vragen; die verschijnt dan hier."
   },
   "appsView.errorLoading": {
     "defaultMessage": "Apps laden mislukt: {error}"
@@ -57,7 +57,7 @@
     "defaultMessage": "Bezig met laden van apps..."
   },
   "appsView.noAppsDescription": {
-    "defaultMessage": "Open een chat en vraag goose om de app die je wilt. Hij kan er een voor je bouwen en die komt hier te staan. Of importeer met de knop hierboven een app die iemand met je heeft gedeeld."
+    "defaultMessage": "Open een chat en vraag Sophia om de app die je wilt. Hij kan er een voor je bouwen en die komt hier te staan. Of importeer met de knop hierboven een app die iemand met je heeft gedeeld."
   },
   "appsView.noAppsTitle": {
     "defaultMessage": "Geen apps beschikbaar"
@@ -96,7 +96,7 @@
     "defaultMessage": "Inloggegevens verwijderd"
   },
   "authSettings.description": {
-    "defaultMessage": "Beheer de providergegevens die goose lokaal bewaart."
+    "defaultMessage": "Beheer de providergegevens die Sophia lokaal bewaart."
   },
   "authSettings.empty": {
     "defaultMessage": "Er zijn lokaal geen providergegevens gevonden."
@@ -183,10 +183,10 @@
     "defaultMessage": "Starten"
   },
   "chat.notification.taskComplete.body": {
-    "defaultMessage": "Klik hier om Goose weer naar voren te halen."
+    "defaultMessage": "Klik hier om Sophia weer naar voren te halen."
   },
   "chat.notification.taskComplete.title": {
-    "defaultMessage": "Goose is klaar met de taak."
+    "defaultMessage": "Sophia is klaar met de taak."
   },
   "chatInput.dictationError": {
     "defaultMessage": "Fout bij dicteren"
@@ -234,13 +234,13 @@
     "defaultMessage": "Wachten tot de afbeeldingen zijn opgeslagen..."
   },
   "chatSettings.modeDescription": {
-    "defaultMessage": "Kies de modus die Goose standaard gebruikt voor nieuwe sessies. Bestaande sessies houden hun huidige modus."
+    "defaultMessage": "Kies de modus die Sophia standaard gebruikt voor nieuwe sessies. Bestaande sessies houden hun huidige modus."
   },
   "chatSettings.modeTitle": {
     "defaultMessage": "Standaardmodus"
   },
   "chatSettings.responseStylesDescription": {
-    "defaultMessage": "Kies hoe Goose zijn antwoorden opmaakt"
+    "defaultMessage": "Kies hoe Sophia zijn antwoorden opmaakt"
   },
   "chatSettings.responseStylesTitle": {
     "defaultMessage": "Antwoordstijlen"
@@ -261,10 +261,10 @@
     "defaultMessage": "Configuratie-editor"
   },
   "configSettings.description": {
-    "defaultMessage": "Pas je goose-configuratie aan"
+    "defaultMessage": "Pas je Sophia-configuratie aan"
   },
   "configSettings.descriptionWithProvider": {
-    "defaultMessage": "Pas je goose-configuratie aan (huidige instellingen voor {provider})"
+    "defaultMessage": "Pas je Sophia-configuratie aan (huidige instellingen voor {provider})"
   },
   "configSettings.done": {
     "defaultMessage": "Klaar"
@@ -369,7 +369,7 @@
     "defaultMessage": "{model} · contextvenster van {limit} tokens"
   },
   "contextXray.providerManagesContext": {
-    "defaultMessage": "{provider} houdt zelf de gespreksgeschiedenis bij en krijgt van goose alleen de laatste prompt. Er is dus geen verzoek om uit te splitsen."
+    "defaultMessage": "{provider} houdt zelf de gespreksgeschiedenis bij en krijgt van Sophia alleen de laatste prompt. Er is dus geen verzoek om uit te splitsen."
   },
   "contextXray.refresh": {
     "defaultMessage": "Verversen"
@@ -393,7 +393,7 @@
     "defaultMessage": "Max. aantal rondes"
   },
   "conversationLimitsDropdown.maxTurnsDescription": {
-    "defaultMessage": "Hoeveel rondes de agent mag doen voordat Goose je om input vraagt"
+    "defaultMessage": "Hoeveel rondes de agent mag doen voordat Sophia je om input vraagt"
   },
   "costTracker.costUnavailable": {
     "defaultMessage": "Geen kostengegevens voor {model} ({inputTokens} in, {outputTokens} uit)"
@@ -813,7 +813,7 @@
     "defaultMessage": "Instellingen van {name} bewerken"
   },
   "defaultCardButtons.getStarted": {
-    "defaultMessage": "Ga aan de slag met goose!"
+    "defaultMessage": "Ga aan de slag met Sophia!"
   },
   "defaultProviderSetupForm.apiHostLabel": {
     "defaultMessage": "API-host"
@@ -1032,7 +1032,7 @@
     "defaultMessage": "Er is iets fout gegaan."
   },
   "errorBoundary.errorWithVersion": {
-    "defaultMessage": "Er is iets fout gegaan in Goose v{version}."
+    "defaultMessage": "Er is iets fout gegaan in Sophia v{version}."
   },
   "errorBoundary.heading": {
     "defaultMessage": "Honk!"
@@ -1221,7 +1221,7 @@
     "defaultMessage": "Extensies die je hier aanzet, staan standaard aan in nieuwe chats. Je kunt ze ook tijdens een chat aan- en uitzetten."
   },
   "extensionsView.description": {
-    "defaultMessage": "Deze extensies werken met het Model Context Protocol (MCP). Ze breiden uit wat Goose kan, met drie onderdelen: prompts, bronnen en tools. {searchShortcut} om te zoeken."
+    "defaultMessage": "Deze extensies werken met het Model Context Protocol (MCP). Ze breiden uit wat Sophia kan, met drie onderdelen: prompts, bronnen en tools. {searchShortcut} om te zoeken."
   },
   "extensionsView.heading": {
     "defaultMessage": "Extensies"
@@ -1239,13 +1239,13 @@
     "defaultMessage": "AA:BB:CC:... of sha256/base64"
   },
   "externalBackendSection.description": {
-    "defaultMessage": "Goose start standaard een lokale backend. Gebruik dit om met een externe ACP-backend te verbinden."
+    "defaultMessage": "Sophia start standaard een lokale backend. Gebruik dit om met een externe ACP-backend te verbinden."
   },
   "externalBackendSection.fingerprintRequiresHttps": {
     "defaultMessage": "Een certificaat-vingerafdruk vraagt een https-URL"
   },
   "externalBackendSection.restartNote": {
-    "defaultMessage": "Wijzigingen gelden voor nieuwe chatvensters. Herstart Goose om bestaande vensters bij te werken."
+    "defaultMessage": "Wijzigingen gelden voor nieuwe chatvensters. Herstart Sophia om bestaande vensters bij te werken."
   },
   "externalBackendSection.secretKey": {
     "defaultMessage": "Geheime sleutel"
@@ -1260,7 +1260,7 @@
     "defaultMessage": "Basis-URL van de backend"
   },
   "externalBackendSection.serverUrlHelp": {
-    "defaultMessage": "Vul de HTTP(S)-basis-URL in. Goose kijkt op /status en verbindt met /acp onder die basis."
+    "defaultMessage": "Vul de HTTP(S)-basis-URL in. Sophia kijkt op /status en verbindt met /acp onder die basis."
   },
   "externalBackendSection.title": {
     "defaultMessage": "Externe backend (ACP)"
@@ -1323,7 +1323,7 @@
     "defaultMessage": "Developer"
   },
   "goosehintsModal.dialogDescription": {
-    "defaultMessage": "Geef extra context over je project, zodat Goose je beter begrijpt"
+    "defaultMessage": "Geef extra context over je project, zodat Sophia je beter begrijpt"
   },
   "goosehintsModal.dialogTitle": {
     "defaultMessage": "Projecthints instellen (.goosehints)"
@@ -1344,7 +1344,7 @@
     "defaultMessage": ".goosehints-bestand gevonden op: {filePath}"
   },
   "goosehintsModal.helpText1": {
-    "defaultMessage": ".goosehints is een tekstbestand waarin je extra context over je project zet, zodat Goose je beter begrijpt."
+    "defaultMessage": ".goosehints is een tekstbestand waarin je extra context over je project zet, zodat Sophia je beter begrijpt."
   },
   "goosehintsModal.helpText2": {
     "defaultMessage": "Zorg dat de extensie {bold} aanstaat op de extensiepagina. Die extensie is nodig voor .goosehints. Je moet je sessie opnieuw starten voordat wijzigingen in .goosehints werken."
@@ -1371,13 +1371,13 @@
     "defaultMessage": "Instellen"
   },
   "goosehintsSection.description": {
-    "defaultMessage": "Stel het .goosehints-bestand van je project in om Goose extra context te geven"
+    "defaultMessage": "Stel het .goosehints-bestand van je project in om Sophia extra context te geven"
   },
   "goosehintsSection.title": {
     "defaultMessage": "Projecthints (.goosehints)"
   },
   "groupedExtensionLoadingToast.askGoose": {
-    "defaultMessage": "Vraag het goose"
+    "defaultMessage": "Vraag het Sophia"
   },
   "groupedExtensionLoadingToast.collapseDetails": {
     "defaultMessage": "Details inklappen"
@@ -1497,7 +1497,7 @@
     "defaultMessage": "Hugging Face"
   },
   "imagePreview.altText": {
-    "defaultMessage": "goose-afbeelding"
+    "defaultMessage": "Sophia-afbeelding"
   },
   "imagePreview.clickToCollapse": {
     "defaultMessage": "Klik om in te klappen"
@@ -1545,7 +1545,7 @@
     "defaultMessage": "Receptbestand"
   },
   "importRecipeForm.reviewWarning": {
-    "defaultMessage": "Kijk receptbestanden eerst na voordat je ze aan goose toevoegt."
+    "defaultMessage": "Kijk receptbestanden eerst na voordat je ze aan Sophia toevoegt."
   },
   "importRecipeForm.schemaDescription": {
     "defaultMessage": "Je YAML- of JSON-bestand moet deze opbouw hebben. Verplicht zijn: title, description, en instructions óf prompt."
@@ -1656,13 +1656,13 @@
     "defaultMessage": "Sneltoetsen in de app"
   },
   "keyboardShortcuts.categoryApplicationDescription": {
-    "defaultMessage": "Deze sneltoetsen werken als Goose de actieve app is"
+    "defaultMessage": "Deze sneltoetsen werken als Sophia de actieve app is"
   },
   "keyboardShortcuts.categoryGlobal": {
     "defaultMessage": "Sneltoetsen voor het hele systeem"
   },
   "keyboardShortcuts.categoryGlobalDescription": {
-    "defaultMessage": "Deze sneltoetsen werken overal, ook als Goose niet actief is"
+    "defaultMessage": "Deze sneltoetsen werken overal, ook als Sophia niet actief is"
   },
   "keyboardShortcuts.categorySearch": {
     "defaultMessage": "Sneltoetsen bij zoeken"
@@ -1704,10 +1704,10 @@
     "defaultMessage": "Vorige zoeken"
   },
   "keyboardShortcuts.focusWindowDescription": {
-    "defaultMessage": "Het Goose-venster van waar dan ook naar voren halen"
+    "defaultMessage": "Het Sophia-venster van waar dan ook naar voren halen"
   },
   "keyboardShortcuts.focusWindowLabel": {
-    "defaultMessage": "Goose-venster naar voren"
+    "defaultMessage": "Sophia-venster naar voren"
   },
   "keyboardShortcuts.loading": {
     "defaultMessage": "Bezig met laden..."
@@ -1719,7 +1719,7 @@
     "defaultMessage": "Nieuwe chat"
   },
   "keyboardShortcuts.newChatWindowDescription": {
-    "defaultMessage": "Een nieuw Goose-venster openen"
+    "defaultMessage": "Een nieuw Sophia-venster openen"
   },
   "keyboardShortcuts.newChatWindowLabel": {
     "defaultMessage": "Nieuw chatvenster"
@@ -1758,7 +1758,7 @@
     "defaultMessage": "Terug naar standaard"
   },
   "keyboardShortcuts.restartDescription": {
-    "defaultMessage": "Wijzigingen in sneltoetsen van de app (zoals Nieuwe chat of Instellingen) werken pas na een herstart van Goose. Sneltoetsen voor het hele systeem (Venster naar voren, Snelstarter) werken direct."
+    "defaultMessage": "Wijzigingen in sneltoetsen van de app (zoals Nieuwe chat of Instellingen) werken pas na een herstart van Sophia. Sneltoetsen voor het hele systeem (Venster naar voren, Snelstarter) werken direct."
   },
   "keyboardShortcuts.restartRequired": {
     "defaultMessage": "Herstart nodig"
@@ -1788,7 +1788,7 @@
     "defaultMessage": "Navigatie aan/uit"
   },
   "launcher.placeholder": {
-    "defaultMessage": "Vraag goose wat je wilt..."
+    "defaultMessage": "Vraag Sophia wat je wilt..."
   },
   "liveVoice.connecting": {
     "defaultMessage": "Bezig met verbinden van Live spraak"
@@ -1815,7 +1815,7 @@
     "defaultMessage": "Microfoon aan"
   },
   "liveVoiceSettings.description": {
-    "defaultMessage": "Praat live met Goose"
+    "defaultMessage": "Praat live met Sophia"
   },
   "liveVoiceSettings.title": {
     "defaultMessage": "Live spraak"
@@ -2490,7 +2490,7 @@
     "defaultMessage": "De server is misschien aan het opstarten of even niet bereikbaar."
   },
   "onboardingGuard.checkProviderErrorTitle": {
-    "defaultMessage": "Geen verbinding met de Goose-server"
+    "defaultMessage": "Geen verbinding met de Sophia-server"
   },
   "onboardingGuard.retry": {
     "defaultMessage": "Opnieuw proberen"
@@ -2499,10 +2499,10 @@
     "defaultMessage": "Je eigen AI-agent op deze machine. Verbind met een provider van AI-modellen om te beginnen."
   },
   "onboardingGuard.welcomeTitle": {
-    "defaultMessage": "Welkom bij goose"
+    "defaultMessage": "Welkom bij Sophia"
   },
   "onboardingSuccess.allSet": {
-    "defaultMessage": "Je kunt aan de slag met goose."
+    "defaultMessage": "Je kunt aan de slag met Sophia."
   },
   "onboardingSuccess.connectedTo": {
     "defaultMessage": "Verbonden met {providerName}"
@@ -2748,7 +2748,7 @@
     "defaultMessage": "Prompt opslaan mislukt"
   },
   "promptsSettings.promptEditingDescription": {
-    "defaultMessage": "Pas de prompts aan die bepalen hoe goose zich in verschillende situaties gedraagt. Deze prompts gebruiken Jinja2. Wees voorzichtig met de variabelen in het sjabloon: een verkeerde wijziging kan dingen stukmaken. Deel verbeteringen met de community."
+    "defaultMessage": "Pas de prompts aan die bepalen hoe Sophia zich in verschillende situaties gedraagt. Deze prompts gebruiken Jinja2. Wees voorzichtig met de variabelen in het sjabloon: een verkeerde wijziging kan dingen stukmaken. Deel verbeteringen met de community."
   },
   "promptsSettings.promptEditingTitle": {
     "defaultMessage": "Prompts bewerken"
@@ -2814,7 +2814,7 @@
     "defaultMessage": "Bezig met inloggen..."
   },
   "providerConfigurationModal.addApiKeyDescription": {
-    "defaultMessage": "Voeg je API-sleutel(s) voor deze provider toe om hem in goose te gebruiken"
+    "defaultMessage": "Voeg je API-sleutel(s) voor deze provider toe om hem in Sophia te gebruiken"
   },
   "providerConfigurationModal.browserWindowHint": {
     "defaultMessage": "Er gaat een browservenster open waarin je kunt inloggen."
@@ -2862,7 +2862,7 @@
     "defaultMessage": "Fout"
   },
   "providerConfigurationModal.externalSetupIntro": {
-    "defaultMessage": "Deze provider wordt buiten goose ingesteld. Doe het volgende:"
+    "defaultMessage": "Deze provider wordt buiten Sophia ingesteld. Doe het volgende:"
   },
   "providerConfigurationModal.goBack": {
     "defaultMessage": "Terug"
@@ -2943,7 +2943,7 @@
     "defaultMessage": "Bezig met laden van providers..."
   },
   "providerSettings.onboardingDescription": {
-    "defaultMessage": "Kies een provider van AI-modellen om met goose te beginnen. Je gebruikt daarvoor API-sleutels die je bij de provider aanmaakt; die worden versleuteld en lokaal opgeslagen. Je kunt je provider altijd wijzigen bij de instellingen."
+    "defaultMessage": "Kies een provider van AI-modellen om met Sophia te beginnen. Je gebruikt daarvoor API-sleutels die je bij de provider aanmaakt; die worden versleuteld en lokaal opgeslagen. Je kunt je provider altijd wijzigen bij de instellingen."
   },
   "providerSettings.otherProviders": {
     "defaultMessage": "Andere providers"
@@ -3873,7 +3873,7 @@
     "defaultMessage": "Chatgeschiedenis"
   },
   "sessions.chatHistoryDesc": {
-    "defaultMessage": "Bekijk en doorzoek je eerdere gesprekken met Goose. {shortcut} om te zoeken."
+    "defaultMessage": "Bekijk en doorzoek je eerdere gesprekken met Sophia. {shortcut} om te zoeken."
   },
   "sessions.close": {
     "defaultMessage": "Sluiten"
@@ -4056,7 +4056,7 @@
     "defaultMessage": "Agent-loop"
   },
   "settings.appearance.description": {
-    "defaultMessage": "Stel in hoe goose eruitziet op je systeem"
+    "defaultMessage": "Stel in hoe Sophia eruitziet op je systeem"
   },
   "settings.appearance.title": {
     "defaultMessage": "Weergave"
@@ -4071,7 +4071,7 @@
     "defaultMessage": "Kosten bijhouden"
   },
   "settings.dockIcon.description": {
-    "defaultMessage": "goose in het dock laten zien"
+    "defaultMessage": "Sophia in het dock laten zien"
   },
   "settings.dockIcon.title": {
     "defaultMessage": "Dock-icoon"
@@ -4089,7 +4089,7 @@
     "defaultMessage": "Hulp en feedback"
   },
   "settings.language.description": {
-    "defaultMessage": "Kies in welke taal goose je dingen laat zien"
+    "defaultMessage": "Kies in welke taal Sophia je dingen laat zien"
   },
   "settings.language.dutch": {
     "defaultMessage": "Nederlands"
@@ -4149,7 +4149,7 @@
     "defaultMessage": "Chinees (traditioneel)"
   },
   "settings.menuBarIcon.description": {
-    "defaultMessage": "goose in de menubalk laten zien"
+    "defaultMessage": "Sophia in de menubalk laten zien"
   },
   "settings.menuBarIcon.title": {
     "defaultMessage": "Icoon in de menubalk"
@@ -4170,7 +4170,7 @@
     "defaultMessage": "Klik op Meldingen"
   },
   "settings.notifications.modal.macStep3": {
-    "defaultMessage": "Zoek goose op in de lijst met apps en klik erop"
+    "defaultMessage": "Zoek Sophia op in de lijst met apps en klik erop"
   },
   "settings.notifications.modal.macStep4": {
     "defaultMessage": "Zet meldingen aan en stel ze naar wens in"
@@ -4188,7 +4188,7 @@
     "defaultMessage": "Ga naar Systeem > Meldingen"
   },
   "settings.notifications.modal.winStep3": {
-    "defaultMessage": "Zoek goose op in de lijst met apps en klik erop"
+    "defaultMessage": "Zoek Sophia op in de lijst met apps en klik erop"
   },
   "settings.notifications.modal.winStep4": {
     "defaultMessage": "Zet meldingen aan en stel ze naar wens in"
@@ -4197,7 +4197,7 @@
     "defaultMessage": "Instellingen openen"
   },
   "settings.notifications.task.description": {
-    "defaultMessage": "Geef een melding als Goose een taak afrondt terwijl het venster op de achtergrond staat"
+    "defaultMessage": "Geef een melding als Sophia een taak afrondt terwijl het venster op de achtergrond staat"
   },
   "settings.notifications.task.title": {
     "defaultMessage": "Melding bij afgeronde taak"
@@ -4206,13 +4206,13 @@
     "defaultMessage": "Meldingen"
   },
   "settings.preventSleep.description": {
-    "defaultMessage": "Houd je computer wakker zolang goose aan een taak werkt (het scherm mag wel op slot)"
+    "defaultMessage": "Houd je computer wakker zolang Sophia aan een taak werkt (het scherm mag wel op slot)"
   },
   "settings.preventSleep.title": {
     "defaultMessage": "Slaapstand voorkomen"
   },
   "settings.theme.description": {
-    "defaultMessage": "Pas aan hoe goose eruitziet"
+    "defaultMessage": "Pas aan hoe Sophia eruitziet"
   },
   "settings.theme.title": {
     "defaultMessage": "Thema"
@@ -4308,7 +4308,7 @@
     "defaultMessage": "Zoek vaardigheden..."
   },
   "skillsView.skillsDescription": {
-    "defaultMessage": "Bekijk de vaardigheden die zijn geïnstalleerd en die Goose meer laten kunnen. {shortcut} om te zoeken."
+    "defaultMessage": "Bekijk de vaardigheden die zijn geïnstalleerd en die Sophia meer laten kunnen. {shortcut} om te zoeken."
   },
   "skillsView.skillsTitle": {
     "defaultMessage": "Vaardigheden"
@@ -4668,7 +4668,7 @@
     "defaultMessage": "{toolName} toestaan?"
   },
   "toolConfirmation.gooseWouldLikeToCallWithName": {
-    "defaultMessage": "Goose wil {toolName} aanroepen. Toestaan?"
+    "defaultMessage": "Sophia wil {toolName} aanroepen. Toestaan?"
   },
   "updateSection.autoDownload": {
     "defaultMessage": "Goose downloadt de update op de achtergrond en installeert hem zodra je afsluit of herstart."
